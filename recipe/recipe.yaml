@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: sagemaker-code-editor
-  version: "1.10.5"
+  version: "1.10.8"
 
 package:
   name: ${{ name|lower }}
@@ -11,15 +11,15 @@ package:
 source:
   - if: linux and x86_64
     then:
-      url: https://github.com/aws/code-editor/releases/download/1.2.5/code-editor-sagemaker-server-1.2.5.tar.gz
-      sha256: 45ceab7649a681d961549c6a18755fa9f0fbd8e01e16605b74715a5a22c7d424
+      url: https://github.com/aws/code-editor/releases/download/1.2.8/code-editor-sagemaker-server-1.2.8.tar.gz
+      sha256: bf7adcd8a469eb153748de2a2959e506694c08eb6f5a49386a8a48061ec3a50d
       target_directory: vscode-reh-web-linux-x64
 
 build:
   skip:
     - win
     - osx and x86_64
-  number: 1
+  number: 0
   dynamic_linking:
     binary_relocation: false
 
